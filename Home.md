@@ -1,1 +1,1 @@
-[Initial Idea][The idea]
+[Initial Idea](The idea)
