@@ -1,1 +1,1 @@
-[Link Text](Page Name)
+[Inital Idea](The Idea)
